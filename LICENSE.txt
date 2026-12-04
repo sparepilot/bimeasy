@@ -1,0 +1,48 @@
+BIMEasy - licence terms
+Version 1, December 2026
+
+BIMEasy is made by Ilya Ershov, Nykirke, Norway.
+
+1. Using this version
+You may install and use this version of BIMEasy free of charge, privately and at work,
+on as many computers as you like, with no time limit.
+
+2. Future versions
+Later versions of BIMEasy, or some of their features, may be offered on other terms,
+including for a fee. That does not change these terms for a version you have already
+installed.
+
+3. Sharing
+You may pass on the unchanged installer free of charge. You may not sell it, change it,
+hand it out under another name or bundle it with other products without written permission.
+
+4. No reverse engineering
+You may not decompile, disassemble or otherwise try to extract the program code, except
+where the law expressly allows it, and except for the open-source components described
+in section 6.
+
+5. No warranty
+BIMEasy is provided "as is", without warranty of any kind. Check the results it gives
+(clashes, distances, quantities, coordinates, version comparisons, aligned drawings)
+before you rely on them in a project. To the extent the law allows, the author is not
+liable for any loss or damage from using the program.
+
+6. Open-source components
+BIMEasy includes open-source components (among others Qt / PySide6, VTK, PyVista,
+IfcOpenShell, NumPy, PROJ / pyproj, openpyxl and the Inter and JetBrains Mono fonts).
+They are used under their own licences, listed with their full texts in
+third_party_licenses.txt in the program folder. Nothing in these terms limits your
+rights under those licences. Their source code is available from the projects
+themselves.
+
+7. Support payments
+Support payments are voluntary. They do not buy a licence, product, service or support,
+and the program works the same whether you pay or not.
+
+8. Privacy
+The program collects no data and sends nothing anywhere. It opens web pages only when
+you click a link or a payment button.
+
+9. Law
+These terms are governed by Norwegian law. Your rights as a consumer under mandatory
+law are not limited.
