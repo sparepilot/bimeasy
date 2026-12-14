@@ -1,5 +1,24 @@
 # Changes
 
+## 0.16.8 (December 2026)
+
+**Added**
+
+- Solibri-style measuring: the point snaps to corners, edge midpoints, edges and faces, and for the second point also perpendicular to a face or edge. A rubber-band line shows the length; Shift places a free point.
+- ΔX / ΔY / ΔZ legs on measurements, like Dalux (tick box in the Measurements panel).
+- "Model updates available" button in the status bar: one click reloads every changed model and keeps hidden elements, colours and sections.
+- Opacity slider in every colour palette.
+- A look closer to Solibri: smooth shading on round surfaces, thin outlines along sharp edges (Settings → Outlines) and softer light.
+- Help → Performance test: graphics card, triangles, load times and frame rate per model.
+
+**Faster**
+
+- Large models open much faster. Several files and big IFC files are read on several CPU cores, models open straight from the cache while the IFC is read in the background, and walls and slabs with openings, pipes and rebar are built without the slow general geometry kernel. Example: a 110 MB architectural model now builds in 19 s instead of 31 s, a rebar model in 20 s instead of 53 s.
+- Smoother navigation on weaker graphics cards: distant heavy elements are simplified while the view moves, only when the card cannot keep up.
+- Less memory, and hiding elements is quicker.
+
+After updating, each model's geometry is rebuilt once the first time you open it.
+
 ## 0.15.1 (December 2026)
 
 - Fixed: walls, slabs and doors no longer become transparent because one of their materials looks like glass. Examples: a vapour barrier (Dampsperre) layer with transparency, glass wool (glassull, Glava), Glasroc boards, glass fibre, or a door with a glass vision panel in its material list. Only real glass (windows, glass walls, glazed panels) is drawn 50 % transparent.
