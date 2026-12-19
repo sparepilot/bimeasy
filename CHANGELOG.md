@@ -1,5 +1,27 @@
 # Changes
 
+## 1.0 (December 2026)
+
+**Added**
+
+- AI button in the window header: connect Claude Desktop (or another AI app with MCP) to BIMEasy. Modes: Off, Read only, Read and view control. The AI can answer questions about the open models (quantities by class, type, storey, system, material or any property; which elements miss a property; element details) and, with view control, select, isolate, colour and section elements. BIMEasy listens only on 127.0.0.1, IFC files are never changed, and view changes are normal Ctrl+Z steps. "Connect Claude or another AI app…" writes the BIMEasy entry into Claude Desktop's config; restart Claude afterwards.
+- Measuring between parallel planes (floor to ceiling, wall to wall) goes perpendicular from the first point instead of along a slanted line. Snaps to corners, midpoints and edges still win; Shift places a free point.
+- Section commands come first in the right-click menu in 3D.
+- The Info panel tabs (Identification, Properties, Quantities…) wrap to a second row when the panel is narrow.
+- Orange support icon in the header and menu.
+
+**Fixed**
+
+- Mouse-wheel zoom with a selected issue no longer jumps through the building.
+- Section fills: no white patches or huge triangles in windows, showers and units; painted elements are filled in their colour; models where everything is semi-transparent can be cut; glass on the floor below no longer shows through the fill.
+- Windows in multi-layer Archicad walls (IfcBuildingElementPart) cut through every layer.
+- Pipes 1–2 cm from a beam no longer disappear into the concrete when seen from far away.
+- Elements made transparent by hand can be selected by clicking when they are closest.
+- Rooms (IfcSpace) placed directly in a storey get that storey in colours and filters.
+- Installer: Norwegian typo on the "ready to install" page.
+
+After updating, each model's geometry is rebuilt once the first time you open it.
+
 ## 0.16.8 (December 2026)
 
 **Added**
