@@ -1,5 +1,22 @@
 # Changes
 
+## 1.0.2 (December 2026)
+
+**Added**
+
+- "Add models…" in the right-click menu on empty space in the Model tree.
+- If the window stops responding, BIMEasy records where it happened in a log file on your PC. The log is not sent anywhere.
+
+**Faster**
+
+- Comparing versions is faster: the old version is built in several processes, and a repeat comparison with the same file reuses it from memory. Example: a 90 MB architectural model now takes about 20 s instead of 35 s the first time, and about 2 s instead of 12 s when repeated.
+- Background loading processes use less memory, and close when idle and together with the program.
+
+**Fixed**
+
+- Length of short duct pieces: pieces shorter than their own diameter were measured too long in the takeoff.
+- Section fill of elements with very many holes no longer blocks the window.
+
 ## 1.0 (December 2026)
 
 **Added**
