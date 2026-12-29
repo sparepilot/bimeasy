@@ -1,5 +1,19 @@
 # Changes
 
+## 1.0.5 (December 2026)
+
+**Faster**
+
+- Clash check is several times faster on large models: long checks now use several processor cores. The clashes found are the same.
+
+**Fixed**
+
+- Opening a saved project now brings back everything saved in it: painted colours, transparency, hidden components, sections and the camera. Earlier versions, including 1.0.4, loaded the models but did not restore these, although they were in the file.
+- If a project cannot be restored completely, BIMEasy says so, and Save asks for a new file name instead of writing over the project.
+- The installer closes the AI bridge helper (BIMEasyMCP.exe) by itself. Before, an update could stop with an error while a connected AI app kept it running.
+
+Did you open a project in an earlier version and find the colours or sections missing? Do not save it there. Open it in 1.0.5: if the file has not been saved over, they are still in it.
+
 ## 1.0.4 (December 2026)
 
 **Added**
