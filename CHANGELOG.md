@@ -1,5 +1,11 @@
 # Changes
 
+## 1.0.3 (December 2026)
+
+**Fixed**
+
+- The window could freeze for good while a section was being recalculated and a dimension label was on screen, for example when zooming right after moving the section.
+
 ## 1.0.2 (December 2026)
 
 **Added**
