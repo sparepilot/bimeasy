@@ -1,5 +1,17 @@
 # Changes
 
+## 1.0.4 (December 2026)
+
+**Added**
+
+- Clash check leaves out provisions for voids ("utsparinger"): a pipe going through the opening made for it is no longer listed. The checkbox "without utsparinger" in the clash panel is on by default; switch it off to check them too.
+- New themes: Graphite, and System, which follows the light or dark setting in Windows. Dark stays the default.
+
+**Fixed**
+
+- Pipes and ducts joined to their own bends, tees, sleeves and other fittings are recognised as joints and left out of the clash list, and so is insulation on its own pipe or duct. The line above the list shows how many such pairs were left out. Joints between rectangular ducts can still appear.
+- The window could stop responding while the clash list was being refreshed after a check.
+
 ## 1.0.3 (December 2026)
 
 **Fixed**
