@@ -1,5 +1,17 @@
 # Changes
 
+## 1.0.6 (January 2027)
+
+**Added**
+
+- PDF, PNG and JPG drawings can be dragged from Explorer straight onto the 2D floor plan. The drawing becomes the underlay of the storey you are looking at.
+- Clash check warns when a pipe or duct model has no connections between its parts, and says what to switch on when exporting it. Without connections, joined parts are recognised only by shape, so some of them can be listed as clashes.
+
+**Fixed**
+
+- Parts connected through the same fitting, such as two pipes in one tee or a pipe and a reducer at a bend, are no longer listed as clashes when they touch inside that fitting. The same goes for their insulation. Clashes away from the fitting are still listed.
+- Stopping a clash check halfway no longer marks clashes it did not get to as Resolved.
+
 ## 1.0.5 (December 2026)
 
 **Faster**
